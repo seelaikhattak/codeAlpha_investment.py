@@ -1,0 +1,3 @@
+stock: AAPL  
+shares:  40 
+total investment : 6000
